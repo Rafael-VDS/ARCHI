@@ -1,8 +1,8 @@
-# 📁 **README — ARCHI Generator**
+# **README — ARCHI**
 
 ## 🏷️ **Description**
 
-**ARCHI Generator** est un script Python permettant de générer automatiquement l’arborescence d’un dossier sous forme de fichier `archi.md`.
+**ARCHI** est un script Python permettant de générer automatiquement l’arborescence d’un dossier sous forme de fichier `archi.md`.
 
 Il propose :
 
@@ -65,7 +65,7 @@ Le fichier contient une **version propre sans codes ANSI**, directement exploita
 
 ```bash
 git clone https://github.com/Rafael-VDS/ARCHI
-cd archi-generator
+cd ARCHI
 ```
 
 ---
